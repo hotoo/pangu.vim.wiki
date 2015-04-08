@@ -4,6 +4,7 @@
 * [THE MARKDOWN FILE EXTENSION](http://daringfireball.net/linked/2014/01/08/markdown-extension)
 * [markdown.yaml](https://gist.github.com/schwa/8311179)
 * [Requirements for Chinese Layout](https://github.com/w3c/clreq)
+* [中文排版需求](http://w3c.github.io/clreq/zh/)
 
 ## 不同的声音
 
